@@ -10,7 +10,7 @@ The **Piloterr GitHub Scraper API** lets you extract public data from GitHub as 
 
 - **GitHub User Info API** — Retrieve public GitHub user profile data including bio, company, location, follower count, repositories, and associated email addresses.
 
-Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
+Use it for technology watch, research monitoring, competitive analysis or feeding AI and analytics pipelines.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
@@ -187,11 +187,11 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 
 ## Practical use cases
 
-- **Lead generation** — Build target account lists from public company data.
-- **CRM enrichment** — Keep firmographics, websites and descriptions up to date.
-- **Market mapping** — Map competitors and segments across countries and industries.
-- **Investment research** — Screen companies, funding and signals for deal flow.
-- **Job market analytics** — Track hiring, roles and salaries where available.
+- **Technology watch** — Follow new projects, models, papers or sites in your field.
+- **Research monitoring** — Track publications and updates on the topics you care about.
+- **Competitive analysis** — Benchmark products, repositories or websites against competitors.
+- **AI & RAG pipelines** — Feed models and agents with fresh, structured technical content.
+- **Analytics & dashboards** — Turn listings and metrics into datasets you can chart and alert on.
 
 ## Why Piloterr?
 
@@ -241,12 +241,11 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
-- [Company Database Scraper API](https://github.com/piloterr/company-data-api)
-- [Crunchbase Scraper API](https://github.com/piloterr/crunchbase-scraper)
-- [Europages Scraper API](https://github.com/piloterr/europages-scraper)
-- [Fiverr Scraper API](https://github.com/piloterr/fiverr-scraper)
-- [G2 Scraper API](https://github.com/piloterr/g2-scraper)
-- [Glassdoor Scraper API](https://github.com/piloterr/glassdoor-scraper)
+- [arXiv Scraper API](https://github.com/piloterr/arxiv-scraper)
+- [DOAJ Scraper API](https://github.com/piloterr/doaj-scraper)
+- [Hugging Face Scraper API](https://github.com/piloterr/huggingface-scraper)
+- [Reuters Scraper API](https://github.com/piloterr/reuters-scraper)
+- [Similarweb Scraper API](https://github.com/piloterr/similarweb-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
