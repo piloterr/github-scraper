@@ -14,7 +14,7 @@ Use it for technology watch, research monitoring, competitive analysis or feedin
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [GitHub User Info API](#github-user-info-api) | `/v2/github/user/info` | 1 | Retrieve public GitHub user profile data including bio, company, location, follower count, repositories, and associated email addresses. |
+| [GitHub User Info API](#github-user-info-api) | `/v2/github/user/info` | 100 | Retrieve public GitHub user profile data including bio, company, location, follower count, repositories, and associated email addresses. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Retrieve public GitHub user profile data including bio, company, location, follower count, repositories, and associated email addresses.
 
-`GET | POST https://api.piloterr.com/v2/github/user/info` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/github/user/info` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -213,7 +213,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/github/user/info` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/github/user/info` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the GitHub API return?
 
